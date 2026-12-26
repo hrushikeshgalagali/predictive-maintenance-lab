@@ -12,3 +12,9 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python -m unittest -v
+      - run: python operating_point.py --output evidence
+      - run: pip freeze > evidence/environment.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: operating-point-evaluation
+          path: evidence/
