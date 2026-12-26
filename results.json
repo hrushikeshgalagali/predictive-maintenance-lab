@@ -1,0 +1,42 @@
+{
+  "data": "synthetic",
+  "train_machines": 45,
+  "test_machines": 15,
+  "confusion": [
+    [
+      1289,
+      9
+    ],
+    [
+      6,
+      196
+    ]
+  ],
+  "report": {
+    "0": {
+      "precision": 0.9953667953667954,
+      "recall": 0.9930662557781201,
+      "f1-score": 0.9942151947551099,
+      "support": 1298.0
+    },
+    "1": {
+      "precision": 0.9560975609756097,
+      "recall": 0.9702970297029703,
+      "f1-score": 0.9631449631449631,
+      "support": 202.0
+    },
+    "accuracy": 0.99,
+    "macro avg": {
+      "precision": 0.9757321781712025,
+      "recall": 0.9816816427405453,
+      "f1-score": 0.9786800789500365,
+      "support": 1500.0
+    },
+    "weighted avg": {
+      "precision": 0.9900785384687825,
+      "recall": 0.99,
+      "f1-score": 0.9900310702316101,
+      "support": 1500.0
+    }
+  }
+}
